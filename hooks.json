@@ -1,0 +1,6 @@
+{
+  "notification": {
+    "command": "~/.claude/hooks/notification.py",
+    "description": "Send notifications via Telegram"
+  }
+}
